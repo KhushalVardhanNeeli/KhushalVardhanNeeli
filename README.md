@@ -7,7 +7,7 @@ I'm a final-year student at BITS Pilani, Hyderabad, studying Mechanical Engineer
 ## Selected projects
 
 - [Indian mutual fund analytics](https://github.com/KhushalVardhanNeeli/mutual-fund-analytics) compares fund returns and risk. [Fund scorecard](https://github.com/KhushalVardhanNeeli/mutual-fund-analytics/blob/main/reports/fund_scorecard.csv)
-- [Drone landing zone mapping](https://github.com/KhushalVardhanNeeli/drone-landing-zone-mapping) is our CS F407 team project on finding a package footprint in an aerial image. [Mapping result](https://github.com/KhushalVardhanNeeli/khushalvardhanneeli.github.io/blob/main/Portfolio/assets/projects/mapping-footprint.svg)
+- [Drone landing zone mapping](https://github.com/KhushalVardhanNeeli/drone-landing-zone-mapping) is our CS F407 team project on finding a package footprint in an aerial image. [Related evaluator output](https://github.com/user-attachments/assets/e61a8067-b5d3-4037-baf0-57cbece2f4e0)
 - [Nifty 100 company financials](https://github.com/KhushalVardhanNeeli/nifty100-analytics) turns financial statements into ratios and sector comparisons. [Financial ratios workbook](https://github.com/KhushalVardhanNeeli/nifty100-analytics/blob/main/data/supporting/financial_ratios.xlsx)
 - [Lantern Leap](https://github.com/KhushalVardhanNeeli/endless-runner) is a browser game about jumping obstacles and collecting fireflies. [Play the game](https://khushalvardhanneeli.github.io/endless-runner/)
 - [Hazardous grid pathfinding](https://github.com/KhushalVardhanNeeli/hazard-grid-pathfinding) is our team assignment on choosing a route with limited lives. [Watch a run](https://github.com/KhushalVardhanNeeli/hazard-grid-pathfinding/blob/main/src/oracle_simulation.gif)
