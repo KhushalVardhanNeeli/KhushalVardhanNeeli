@@ -1,17 +1,13 @@
 # Khushal Vardhan Neeli
 
-I work on data analysis, Python tools, and simulations. My projects range from turning financial statements into dashboards to comparing how agents navigate when they have incomplete information.
+I'm a final-year student at BITS Pilani, Hyderabad, studying Mechanical Engineering and MSc Mathematics with a minor in Computing and Intelligence.
 
-## Personal projects and general development
+[Portfolio](https://khushalvardhanneeli.github.io/) · [LinkedIn](https://www.linkedin.com/in/khushal-vardhan-neeli/)
 
-I build small tools for everyday tasks, including a Python calculator that turns course credits and grades into an Excel report. My hardware experiments use Arduino to measure distance, read infrared sensors, and communicate with a Bluetooth module.
+## Selected projects
 
-## Data analytics
-
-- [Indian mutual fund analytics](https://github.com/KhushalVardhanNeeli/mutual-fund-analytics) follows fund data from raw records to performance and risk reports. Start here if you want to explore a finished scorecard.
-- [Nifty 100 company financials](https://github.com/KhushalVardhanNeeli/nifty100-analytics) turns company statements into financial ratios, peer comparisons, and a dashboard.
-
-## Artificial intelligence coursework
-
-- [Hazardous grid pathfinding](https://github.com/KhushalVardhanNeeli/hazard-grid-pathfinding) explores how an agent chooses a route when short paths can cost lives. The README links to an animated example.
-- [Drone landing zone mapping](https://github.com/KhushalVardhanNeeli/drone-landing-zone-mapping) combines terrain labels and depth estimates to find a place for a package near a target pixel. The [related evaluator](https://github.com/KhushalVardhanNeeli/drone-landing-zone-evaluator) shows how mission settings affect that choice.
+- [Indian mutual fund analytics](https://github.com/KhushalVardhanNeeli/mutual-fund-analytics) compares fund returns and risk. [Fund scorecard](https://github.com/KhushalVardhanNeeli/mutual-fund-analytics/blob/main/reports/fund_scorecard.csv)
+- [Drone landing zone mapping](https://github.com/KhushalVardhanNeeli/drone-landing-zone-mapping) is our CS F407 team project on finding a package footprint in an aerial image. [Mapping result](https://github.com/KhushalVardhanNeeli/khushalvardhanneeli.github.io/blob/main/Portfolio/assets/projects/mapping-footprint.svg)
+- [Nifty 100 company financials](https://github.com/KhushalVardhanNeeli/nifty100-analytics) turns financial statements into ratios and sector comparisons. [Financial ratios workbook](https://github.com/KhushalVardhanNeeli/nifty100-analytics/blob/main/data/supporting/financial_ratios.xlsx)
+- [Lantern Leap](https://github.com/KhushalVardhanNeeli/endless-runner) is a browser game about jumping obstacles and collecting fireflies. [Play the game](https://khushalvardhanneeli.github.io/endless-runner/)
+- [Hazardous grid pathfinding](https://github.com/KhushalVardhanNeeli/hazard-grid-pathfinding) is our team assignment on choosing a route with limited lives. [Watch a run](https://github.com/KhushalVardhanNeeli/hazard-grid-pathfinding/blob/main/src/oracle_simulation.gif)
