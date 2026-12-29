@@ -1,5 +1,7 @@
 # Khushal Vardhan Neeli
 
+[Portfolio](https://khushalvardhanneeli.github.io/)
+
 I work on data analysis, Python tools, and simulations. My projects range from turning financial statements into dashboards to comparing how agents navigate when they have incomplete information.
 
 ## Personal projects and general development
